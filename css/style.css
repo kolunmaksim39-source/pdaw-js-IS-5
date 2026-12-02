@@ -8,5 +8,39 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
-    background: 3;
+    background: 3b1f1a;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    width: 100%;
+    max-width: 380px;
+    padding: 20px;
+}
+
+form {
+    background: #f5f5e9;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+}
+
+h2{
+    margin: 0 0 5px;
+    color: #333;
+    font-size: 13px;
+}
+
+p {
+    margin-top: 0;
+    color: #777;
+    font-size: 13px;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-size: 13px;
+    font-weight: bold;
 }
