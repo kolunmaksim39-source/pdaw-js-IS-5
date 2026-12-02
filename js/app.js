@@ -38,3 +38,4 @@ function validateName() {
 
     return true
 }
+
