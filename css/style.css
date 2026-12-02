@@ -57,3 +57,35 @@ input[type="tel"] {
 input:focus {
     border-color: #999;
 }
+
+input.invalid {
+    border: 1px solid #e63946
+}
+
+small {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    font-weight: normal;
+    font-size: 12px;
+}
+
+.checkbox {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    font-weight: normal;
+    font-size: 12px;
+}
+
+button {
+    width: 100%;
+    padding: 11px;
+    margin-top: 15px;
+    border: none;
+    border-radius: 5px;
+    background: #d62828;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
