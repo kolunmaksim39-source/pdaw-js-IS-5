@@ -44,3 +44,16 @@ label {
     font-size: 13px;
     font-weight: bold;
 }
+
+input[type="text"],
+input[type="tel"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #999;
+}
