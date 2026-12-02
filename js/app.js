@@ -39,3 +39,18 @@ function validateName() {
     return true
 }
 
+function validatePhone() {
+    const value = phoneInput.value.trim();
+
+    if (!/^\d{9}$/.test(value)) {
+        phoneInput.classList.add("invalid");
+        phoneError.textContent = "Telefonul trebuie să conțină exact 9 cifre";
+        return false;
+    }
+
+    phoneInput.classList.remove("invalid");
+    phoneError.textContent = "";
+
+    return true;
+}
+
