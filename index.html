@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>Forno Vecchio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <form id="orderForm">
+
+            <h2>Forno Veechio</h2>
+            <p>Comanda pizza cu livrare</p>
+
+            <label for="name">Nume</label>
+            <input type="text" id="name">
+            <small id="nameError"></small>
+
+            <label for="address">Adresa</label>
+            <input type="text" id="address">
+            <small id="addresError"></small>
+
+            <label for="phone">Telefon</label>
+            <input type="tel" id="phone">
+            <small id="phoneError"></small>
+
+            <label class="checkbox">
+                <input type="checkbox" id="agreement"> Sunt de acord cu regulile
+            </label>
+
+            <button type="submit" id="submitBtn" disabled>Comanda</button>
+
+        </form>
+        <div id="success" class="success hidden">
+            <h2>Comanda a pe drum!</h2>
+            <p>Ana,pizza ajunge in 40 de minute</p>
+        </div>
+        <script src="script.js"></script>
+        
+</body>
+</html>
