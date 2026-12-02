@@ -20,3 +20,21 @@ document.getElementrById("addressError");
 const phoneError =
 document.getElementrById("phoneError");
 
+const success =
+document.getElementrById("success");
+
+function validateName() {
+    const value =
+    nameInput.value.trim();
+
+    if (value.length < 3) {
+        nameInput.classList.add("invalid");
+            nameError.textContent = "Numele trenuie sa contina minimum 3 caractere";
+            return false;
+    }
+
+    nameInput.classList.remove("invalid");
+        nameError.textContent = "";
+
+    return true
+}
